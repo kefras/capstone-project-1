@@ -6,7 +6,7 @@ This repository contains the documentation and assets for my final capstone proj
 
 ## 🎓 Program Overview
 
-- **Participant:** Rev. Kefas Etiku Francis  
+- **Participant:** Kefas Etiku Francis  
 - **Track:** Cloud Engineering  
 - **Duration:** November 2025 – February 2026  
 - **Certification ID:** ST-1096  
